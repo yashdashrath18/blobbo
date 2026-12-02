@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="BLOBBO banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24143D"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#C4B5FD" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#F9A8D4" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#C4B5FD" opacity="0.12"/>
+  <path d="M850 70 C960 35 1060 105 1045 205 C1032 300 920 335 835 285 C745 232 745 105 850 70Z" fill="#C4B5FD" opacity="0.9"/><circle cx="885" cy="165" r="16" fill="#24143D"/><circle cx="965" cy="165" r="16" fill="#24143D"/><path d="M895 225 Q925 250 960 225" fill="none" stroke="#24143D" stroke-width="8" stroke-linecap="round"/><circle cx="790" cy="285" r="34" fill="#F9A8D4"/><circle cx="1085" cy="92" r="26" fill="#F9A8D4"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#C4B5FD">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-1" fill="#FFFFFF">BLOBBO</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">Notes that stay quiet.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#F9A8D4">Calm capture, zero noise.</text>
+  <rect x="64" y="282" width="99" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="113.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Notes</text><rect x="177" y="282" width="164" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="259.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Checklists</text><rect x="355" y="282" width="138" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="424.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Sketches</text>
+</svg>

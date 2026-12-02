@@ -1,4 +1,6 @@
-# Blobbo — Notes that stay quiet
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Blobbo banner" width="100%">
+</p>
 
 Blobbo is a calm, minimal notes app with three ways to capture a thought: text notes, checklist notes, and sketch notes on dotted paper.
 
